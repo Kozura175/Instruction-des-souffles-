@@ -3108,6 +3108,22 @@ header{background:#100817ed;border-color:#b77be855}.brand,.hero h1,.section-head
 .power-illustration.flamme:before{background-image:radial-gradient(ellipse at 50% 90%,#ffb04b 0 8%,transparent 42%),repeating-linear-gradient(105deg,transparent 0 18px,#ff6b3544 20px 26px,transparent 28px 44px),linear-gradient(180deg,#190b22,#481b24)}
 .power-illustration img.breath-art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;opacity:.96;filter:saturate(1.12)}.power-wheel .breath-art{border-radius:inherit}
 .power-illustration.brume:before{background:linear-gradient(135deg,#a8c4d2,#263e52)}.power-illustration.amour:before{background:linear-gradient(135deg,#8e2858,#2a102b)}.power-illustration img.breath-art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+
+
+/* Nettoyage des anciens tracés orbitaux qui débordaient visuellement. */
+.power-wheel .wheel-halo{border:0!important;box-shadow:none!important;background:radial-gradient(circle,#9edcff0a 0 27%,transparent 68%)!important}
+.power-wheel .wheel-halo:before,.power-wheel .wheel-halo:after{content:none!important;display:none!important}
+.power-wheel .wheel-track{animation:none!important}
+.power-wheel .wheel-content{animation:none!important}
+.power-wheel .wheel-power:after{display:none!important;content:none!important}
+.power-wheel .portal-closed{opacity:.5!important;filter:grayscale(1)!important;cursor:not-allowed!important}
+
+/* Souffles fixes : retrait des rotations et flammes orbitales. */
+.power-wheel .wheel-track,.power-wheel .wheel-content,.power-wheel .wheel-halo:before,.power-wheel .wheel-halo:after{animation:none!important}
+.power-wheel .wheel-power:after{content:none!important;display:none!important}
+.power-wheel .portal-closed{cursor:not-allowed!important;opacity:.48!important;filter:grayscale(.8)!important;box-shadow:inset 0 0 0 1px #b9c3cf55!important}
+.power-wheel .portal-closed:hover{filter:grayscale(.8)!important}
+
 </style>
 </head>
 <body class="codex-locked">
@@ -3242,19 +3258,7 @@ header{background:#100817ed;border-color:#b77be855}.brand,.hero h1,.section-head
 
 
 
-/* Nettoyage des anciens tracés orbitaux qui débordaient visuellement. */
-.power-wheel .wheel-halo{border:0!important;box-shadow:none!important;background:radial-gradient(circle,#9edcff0a 0 27%,transparent 68%)!important}
-.power-wheel .wheel-halo:before,.power-wheel .wheel-halo:after{content:none!important;display:none!important}
-.power-wheel .wheel-track{animation:none!important}
-.power-wheel .wheel-content{animation:none!important}
-.power-wheel .wheel-power:after{display:none!important;content:none!important}
-.power-wheel .portal-closed{opacity:.5!important;filter:grayscale(1)!important;cursor:not-allowed!important}
 
-/* Souffles fixes : retrait des rotations et flammes orbitales. */
-.power-wheel .wheel-track,.power-wheel .wheel-content,.power-wheel .wheel-halo:before,.power-wheel .wheel-halo:after{animation:none!important}
-.power-wheel .wheel-power:after{content:none!important;display:none!important}
-.power-wheel .portal-closed{cursor:not-allowed!important;opacity:.48!important;filter:grayscale(.8)!important;box-shadow:inset 0 0 0 1px #b9c3cf55!important}
-.power-wheel .portal-closed:hover{filter:grayscale(.8)!important}
 
 <script>
 (function(){
