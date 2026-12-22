@@ -1,1 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 190"><defs><radialGradient id="b"><stop stop-color="#5a3b8f"/><stop offset="1" stop-color="#090611"/></radialGradient><linearGradient id="l"><stop stop-color="#fff8b4"/><stop offset=".5" stop-color="#ffd64e"/><stop offset="1" stop-color="#a66cff"/></linearGradient></defs><rect width="640" height="190" fill="url(#b)"/><g fill="none" stroke="url(#l)" stroke-linejoin="round" stroke-linecap="round"><path stroke-width="13" d="m340-10-110 100h85l-55 112 155-139h-88l55-73z"/><path stroke-width="5" d="m115 0-35 65 52-5-45 82M520 5l-45 63 48-5-35 70"/></g><g fill="#fff5c2"><circle cx="175" cy="48" r="4"/><circle cx="475" cy="145" r="4"/><circle cx="550" cy="45" r="3"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 190">
+<defs>
+ <linearGradient id="sky" y2="1"><stop stop-color="#6f5b9c"/><stop offset=".48" stop-color="#29213f"/><stop offset="1" stop-color="#090b18"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#d8c8ff" stop-opacity=".85"/><stop offset="1" stop-color="#9b7be8" stop-opacity="0"/></radialGradient>
+ <linearGradient id="cloud" y2="1"><stop stop-color="#b9add7"/><stop offset="1" stop-color="#37314f"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="13"/></filter>
+</defs>
+<rect width="640" height="190" fill="url(#sky)"/>
+<ellipse cx="320" cy="135" rx="245" ry="78" fill="url(#glow)" opacity=".8" filter="url(#blur)"/>
+<g fill="url(#cloud)" opacity=".94">
+ <ellipse cx="170" cy="92" rx="145" ry="47"/>
+ <ellipse cx="300" cy="78" rx="160" ry="59"/>
+ <ellipse cx="465" cy="98" rx="145" ry="48"/>
+ <ellipse cx="320" cy="126" rx="270" ry="48"/>
+</g>
+<g fill="#d9d0ef" opacity=".22" filter="url(#blur)">
+ <ellipse cx="280" cy="62" rx="125" ry="27"/>
+ <ellipse cx="465" cy="70" rx="90" ry="22"/>
+</g>
+<path d="M0 158Q110 135 220 157T440 154T640 150V190H0Z" fill="#090b18" opacity=".68"/>
+<g fill="#e9e0ff" opacity=".7">
+ <circle cx="115" cy="35" r="2"/><circle cx="520" cy="38" r="3"/><circle cx="575" cy="118" r="2"/>
+</g>
+</svg>
