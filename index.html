@@ -3110,19 +3110,17 @@ header{background:#100817ed;border-color:#b77be855}.brand,.hero h1,.section-head
 .power-illustration.brume:before{background:linear-gradient(135deg,#a8c4d2,#263e52)}.power-illustration.amour:before{background:linear-gradient(135deg,#8e2858,#2a102b)}.power-illustration img.breath-art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 
 
-/* Nettoyage des anciens tracés orbitaux qui débordaient visuellement. */
-.power-wheel .wheel-halo{border:0!important;box-shadow:none!important;background:radial-gradient(circle,#9edcff0a 0 27%,transparent 68%)!important}
-.power-wheel .wheel-halo:before,.power-wheel .wheel-halo:after{content:none!important;display:none!important}
-.power-wheel .wheel-track{animation:none!important}
-.power-wheel .wheel-content{animation:none!important}
-.power-wheel .wheel-power:after{display:none!important;content:none!important}
-.power-wheel .portal-closed{opacity:.5!important;filter:grayscale(1)!important;cursor:not-allowed!important}
-
-/* Souffles fixes : retrait des rotations et flammes orbitales. */
-.power-wheel .wheel-track,.power-wheel .wheel-content,.power-wheel .wheel-halo:before,.power-wheel .wheel-halo:after{animation:none!important}
+/* Rotation continue des huit médaillons autour du sceau central. */
+.power-wheel .wheel-track{animation:wheel-orbit 58s linear infinite!important;transform-origin:50% 50%}
+.power-wheel .wheel-content{animation:wheel-counter 58s linear infinite!important}
+.power-wheel .wheel-halo:before{animation:wheel-orbit 72s linear infinite!important}
+.power-wheel .wheel-halo:after{animation:wheel-counter 92s linear infinite!important}
 .power-wheel .wheel-power:after{content:none!important;display:none!important}
 .power-wheel .portal-closed{cursor:not-allowed!important;opacity:.48!important;filter:grayscale(.8)!important;box-shadow:inset 0 0 0 1px #b9c3cf55!important}
 .power-wheel .portal-closed:hover{filter:grayscale(.8)!important}
+@media(prefers-reduced-motion:reduce){
+ .power-wheel .wheel-track,.power-wheel .wheel-content,.power-wheel .wheel-halo:before,.power-wheel .wheel-halo:after{animation:none!important}
+}
 
 </style>
 </head>
@@ -3138,7 +3136,7 @@ header{background:#100817ed;border-color:#b77be855}.brand,.hero h1,.section-head
     <p>Les huit souffles sont réunis dans ce parchemin des Pourfendeurs.</p><aside class="entry-warning"><span class="entry-warning-mark">✿</span><div><strong>AVERTISSEMENT — GLYCINE</strong><p>Ce parchemin est entièrement fait de glycine, la faiblesse des démons. Sa nature repousse les démons et protège les Pourfendeurs.</p></div></aside>
 
     <button class="entry-button" id="enter-codex" type="button"><span>ENTRER</span><b>↗</b></button>
-    <div class="entry-foot">UN PROJET IMAGINÉ ET RÉALISÉ PAR TREIZH</div>
+    <div class="entry-foot">UN PROJET IMAGINÉ ET RÉALISÉ PAR Ryuma Shoei · Pourfendeur de la Flamme</div>
 
   </div>
 
@@ -3154,7 +3152,7 @@ header{background:#100817ed;border-color:#b77be855}.brand,.hero h1,.section-head
 <div class="clock-face"><div class="clock-roman">
 <span style="--a:0deg">XII</span><span style="--a:30deg">I</span><span style="--a:60deg">II</span><span style="--a:90deg">III</span><span style="--a:120deg">IV</span><span style="--a:150deg">V</span><span style="--a:180deg">VI</span><span style="--a:210deg">VII</span><span style="--a:240deg">VIII</span><span style="--a:270deg">IX</span><span style="--a:300deg">X</span><span style="--a:330deg">XI</span>
 </div><div class="clock-hands"><i class="clock-hub"></i></div></div></div>
-<div class="hero-inner"><div class="eyebrow">Archives et savoirs de l'Ordre</div><h1>Le Codex des<br>Souffles</h1><p>Bienvenue dans les archives des Souffles. Explore les six domaines, découvre leurs dons et leurs auras, puis prends le temps de trouver celui qui te correspond.</p><span class="seal">✦ SAVOIR · PUISSANCE · HÉRITAGE ✦</span><div class="author-credit"><span class="author-line"></span><span>Un projet imaginé et réalisé par <strong>Treizh</strong></span><span class="author-line"></span></div>
+<div class="hero-inner"><div class="eyebrow">Archives et savoirs de l'Ordre</div><h1>Le Codex des<br>Souffles</h1><p>Bienvenue dans les archives des Souffles. Explore les six domaines, découvre leurs dons et leurs auras, puis prends le temps de trouver celui qui te correspond.</p><span class="seal">✦ SAVOIR · PUISSANCE · HÉRITAGE ✦</span><div class="author-credit"><span class="author-line"></span><span>Ryuma Shoei · Pourfendeur de la Flamme</span><span class="author-line"></span></div>
 <div class="welcome-actions"><div class="welcome-motto">« La connaissance révèle le souffle. »</div></div>
 <div class="welcome-index"><div><b>06</b><span>SOUFFLES RÉPERTORIÉS</span></div><i></i><div><b>∞</b><span>SAVOIRS À TRANSMETTRE</span></div><i></i><div><b>01</b><span>CODEX DE RÉFÉRENCE</span></div></div></div></section>
 <main>
@@ -3166,7 +3164,7 @@ header{background:#100817ed;border-color:#b77be855}.brand,.hero h1,.section-head
 <p>Choisis un portail pour pénétrer dans les archives de son souffle sanguinaire.</p></div>
 
   <aside class="codex-seal-warning"><span class="seal-warning-symbol" aria-hidden="true">✿</span><div><span class="guide-number">AVERTISSEMENT · PARCHEMIN DE GLYCINE</span><h3>Un parchemin entièrement fait de glycine</h3><p>Ce codex est entièrement constitué de glycine, la faiblesse des démons. La glycine repousse et affaiblit les démons : ce parchemin est réservé aux Pourfendeurs.</p></div></aside>
-<section id="presentation" class="intro intro-bottom entry-about"><div class="presentation-kicker">✦ GUIDE DE RÉFÉRENCE · ORDRE DES POURFENDEURS ✦</div><h3>À propos du Codex</h3><p class="presentation-lead">Créé par Treizh, ce Codex accompagne les jeunes Pourfendeurs dans la découverte des huit souffles, de leurs particularités et de leurs voies de maîtrise.</p><div class="presentation-rule"></div><div class="presentation-grid"><article class="presentation-card"><span class="presentation-number">I</span><h4>La voie du Pourfendeur</h4><p>Un guide pour comprendre les disciplines du souffle, leurs principes et leur héritage.</p></article><article class="presentation-card"><span class="presentation-number">II</span><h4>Les rangs</h4><p>Les rangs de référence sont désormais Kinoe et Pilier. Les noms de leurs représentants seront ajoutés ultérieurement.</p></article><article class="presentation-card"><span class="presentation-number">III</span><h4>Un savoir à transmettre</h4><p>Chaque fiche rassemble les informations utiles pour apprendre, progresser et comprendre les différentes voies.</p></article></div><div class="presentation-purpose"><span class="purpose-mark">✧</span><div><strong>La vocation du Codex</strong><p>Présenter les souffles et guider chaque jeune Pourfendeur dans sa progression.</p></div></div><div class="presentation-signature">Un projet imaginé et réalisé par <strong>Treizh</strong></div></section>
+<section id="presentation" class="intro intro-bottom entry-about"><div class="presentation-kicker">✦ GUIDE DE RÉFÉRENCE · ORDRE DES POURFENDEURS ✦</div><h3>À propos du Codex</h3><p class="presentation-lead">Présenté par Ryuma Shoei, Pourfendeur de la Flamme, ce guide accompagne les jeunes Pourfendeurs dans la découverte des huit souffles, de leurs particularités et de leurs voies de maîtrise.</p><div class="presentation-rule"></div><div class="presentation-grid"><article class="presentation-card"><span class="presentation-number">I</span><h4>La voie du Pourfendeur</h4><p>Un guide pour comprendre les disciplines du souffle, leurs principes et leur héritage.</p></article><article class="presentation-card"><span class="presentation-number">II</span><h4>Les rangs</h4><p>Les rangs de référence sont désormais Kinoe et Pilier. Les noms de leurs représentants seront ajoutés ultérieurement.</p></article><article class="presentation-card"><span class="presentation-number">III</span><h4>Un savoir à transmettre</h4><p>Chaque fiche rassemble les informations utiles pour apprendre, progresser et comprendre les différentes voies.</p></article></div><div class="presentation-purpose"><span class="purpose-mark">✧</span><div><strong>La vocation du Codex</strong><p>Présenter les souffles et guider chaque jeune Pourfendeur dans sa progression.</p></div></div><div class="presentation-signature">Ryuma Shoei · Pourfendeur de la Flamme</div></section>
 
   <div class="power-wheel" aria-label="Les huit souffles en orbite"><div class="wheel-halo"></div><div class="wheel-track"><button class="wheel-power portal-fleur" type="button" data-portal="souffle-fleur" aria-label="Ouvrir la fiche Fleur" style="--angle:0deg"><span class="wheel-content"><div class="wheel-art power-illustration fleur" aria-hidden="true"><img class="breath-art" src="assets/souffle-fleur.svg" alt="" loading="lazy"><div class="illustration-caption">Lianes épineuses</div><svg viewBox="0 0 640 190" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M75 180C170 145 200 70 320 95S470 150 570 15" stroke-width="9"/><path d="M155 140l-70-48 12 78 58-30M230 95l-12-72 65 45-53 27M350 104l-10-75 65 45-55 30M455 137l15-70 55 48-70 22M525 70l-12-58 58 26-46 32" stroke-width="7"/><path d="M150 140l-25-37 35 18M230 95l-3-39 29 24M350 104l-2-42 31 26M455 137l23-40 9 35" stroke-width="4"/></g></svg></div><span class="portal-label">Fleur</span><span class="wheel-hint">OUVRIR LA FICHE ↗</span></span></button>
 <button class="wheel-power portal-roche" type="button" data-portal="souffle-roche" aria-label="Ouvrir la fiche Roche" style="--angle:45deg"><span class="wheel-content"><div class="wheel-art power-illustration roche" aria-hidden="true"><img class="breath-art" src="assets/souffle-roche.svg" alt="" loading="lazy"><div class="illustration-caption">Cristaux de roche</div><svg viewBox="0 0 640 190" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="5"><path d="M320 12l74 48-9 78-65 42-65-42-9-78zM320 12v168M246 60l139 78M394 60l-139 78M320 12l-74 48M320 12l74 48M255 138l65 42 65-42"/><path d="M115 35l60 60-20 62-55-62zM525 35l-60 60 20 62 55-62z" opacity=".6"/></g></svg></div><span class="portal-label">Roche</span><span class="wheel-hint">OUVRIR LA FICHE ↗</span></span></button>
