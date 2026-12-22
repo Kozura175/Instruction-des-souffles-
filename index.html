@@ -3299,6 +3299,54 @@ body[data-view="power"] .power.selected summary{
  background-image:radial-gradient(ellipse at 50% 90%,rgba(255,144,63,.42),transparent 42%),linear-gradient(180deg,#26121d,#481b24)!important;
 }
 
+
+/* Correctif définitif : masquer les anciens dessins SVG anguleux et les anciennes PNG décoratives. */
+.power-illustration > svg,
+.power-wheel .wheel-art > svg,
+body[data-view="power"] .power.selected .power-illustration svg{
+  display:none!important;
+}
+.power-illustration.fleur,
+.power-illustration.roche,
+.power-illustration.foudre,
+.power-illustration.eau,
+.power-illustration.son,
+.power-illustration.flamme,
+.power-illustration.brume,
+.power-illustration.amour{
+  background-image:none!important;
+}
+.power-illustration.fleur:before,
+.power-illustration.roche:before,
+.power-illustration.foudre:before,
+.power-illustration.eau:before,
+.power-illustration.son:before,
+.power-illustration.flamme:before,
+.power-illustration.brume:before,
+.power-illustration.amour:before{
+  display:none!important;
+}
+.power-wheel .wheel-art.power-illustration{
+  background-image:none!important;
+}
+.power.selected:after{
+  background-image:none!important;
+  opacity:0!important;
+}
+.power.selected#souffle-fleur:after,
+.power.selected#souffle-roche:after,
+.power.selected#souffle-foudre:after,
+.power.selected#souffle-eau:after,
+.power.selected#souffle-son:after,
+.power.selected#souffle-flamme:after{
+  background-image:none!important;
+}
+.power-illustration img.breath-art{
+  position:absolute!important;inset:0!important;z-index:1!important;
+  display:block!important;width:100%!important;height:100%!important;
+  object-fit:cover!important;opacity:1!important;
+}
+
 </style>
 </head>
 <body class="codex-locked">
