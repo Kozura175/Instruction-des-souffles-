@@ -4014,3 +4014,41 @@ body[data-view="power"] .power.selected .rubrique h4{
   border-bottom-color:var(--soft-edge)!important;
   box-shadow:none!important;
 }
+
+
+/* Nettoyage des filets horizontaux blancs hérités des anciens styles de fiches. */
+body[data-view="power"] .power.selected .power-body h4,
+body[data-view="power"] .power.selected .rubrique h4,
+body[data-view="power"] .power.selected .aura-heading,
+body[data-view="power"] .power.selected .rubrique-label,
+body[data-view="power"] .power.selected .leadership,
+body[data-view="power"] .power.selected .leadership p,
+body[data-view="power"] .power.selected .note{
+  border-top:0!important;
+  border-bottom:0!important;
+  outline:0!important;
+}
+body[data-view="power"] .power.selected .aura-heading:before,
+body[data-view="power"] .power.selected .aura-heading:after,
+body[data-view="power"] .power.selected .rubrique-label:before,
+body[data-view="power"] .power.selected .rubrique-label:after,
+body[data-view="power"] .power.selected .power-body h4:before,
+body[data-view="power"] .power.selected .power-body h4:after{
+  content:none!important;
+  display:none!important;
+  border:0!important;
+  background:none!important;
+  box-shadow:none!important;
+}
+body[data-view="power"] .power.selected hr{
+  display:none!important;
+  height:0!important;
+  border:0!important;
+  margin:0!important;
+}
+body[data-view="power"] .power.selected .rubrique,
+body[data-view="power"] .power.selected .power-illustration,
+body[data-view="power"] .power.selected summary{
+  border-top-color:var(--soft-edge)!important;
+  border-bottom-color:var(--soft-edge)!important;
+}
