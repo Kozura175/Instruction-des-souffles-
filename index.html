@@ -3205,7 +3205,7 @@ header{background:#100817ed;border-color:#b77be855}.brand,.hero h1,.section-head
     </details>
     <details class="power" id="souffle-eau">
       <summary><span class="power-title"><span class="power-icon"><svg viewBox="0 0 32 32" class="icon-eau" aria-hidden="true"><path d="M12 3h8M14 3v9L7 24a3 3 0 0 0 3 5h12a3 3 0 0 0 3-5l-7-12V3" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M10 22c4-3 8 3 13-1l2 4a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2z" fill="currentColor" opacity=".65"/></svg></span><span><span class="power-num">Fiche 04</span><br><span class="power-name">Eau</span></span></span></summary>
-      85782<div class="power-illustration eau" aria-hidden="true"><img class="breath-art" src="assets/souffle-eau.svg" alt="" loading="lazy"><div class="illustration-caption">Essence corrosive</div><svg viewBox="0 0 640 190" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M280 15h80m-65 0v55l-65 85q-12 18 12 18h136q24 0 12-18l-65-85V15" stroke-width="8"/><path d="M235 137q85-35 170 0v18q-85 25-170 0z" fill="currentColor" opacity=".55" stroke="none"/><path d="M145 35c-25 28 24 38 0 65s-8 43 0 55M480 25c-25 28 24 38 0 65s-8 43 0 55" stroke-width="5" opacity=".7"/><circle cx="185" cy="50" r="13"/><circle cx="445" cy="125" r="18"/><circle cx="500" cy="40" r="7"/></g></svg></div>
+      <div class="power-illustration eau" aria-hidden="true"><img class="breath-art" src="assets/souffle-eau.svg" alt="" loading="lazy"><div class="illustration-caption">Essence corrosive</div><svg viewBox="0 0 640 190" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M280 15h80m-65 0v55l-65 85q-12 18 12 18h136q24 0 12-18l-65-85V15" stroke-width="8"/><path d="M235 137q85-35 170 0v18q-85 25-170 0z" fill="currentColor" opacity=".55" stroke="none"/><path d="M145 35c-25 28 24 38 0 65s-8 43 0 55M480 25c-25 28 24 38 0 65s-8 43 0 55" stroke-width="5" opacity=".7"/><circle cx="185" cy="50" r="13"/><circle cx="445" cy="125" r="18"/><circle cx="500" cy="40" r="7"/></g></svg></div>
         
         <section class="rubrique rubrique-direction"><div class="rubrique-label">✦ Direction du souffle</div><div class="leadership"><p><strong>Pilier</strong><span class="leader-name">À désigner</span></p><p><strong>Kinoe</strong><span class="leader-name">À désigner</span></p><p><strong>Co-gérant</strong><span class="leader-name">Aucun</span></p></div></section>
         <section class="rubrique rubrique-base"><div class="rubrique-label">I · Attribut de base</div><h4>Boost de base — à l’arrivée dans le souffle</h4><div class="bonus-list"><span class="bonus">+10 % de résistance naturelle</span></div><p>Un bonus de vitesse ainsi qu’un peu plus de force.</p></section>
@@ -3240,6 +3240,15 @@ header{background:#100817ed;border-color:#b77be855}.brand,.hero h1,.section-head
 </main>
 
 
+
+
+/* Nettoyage des anciens tracés orbitaux qui débordaient visuellement. */
+.power-wheel .wheel-halo{border:0!important;box-shadow:none!important;background:radial-gradient(circle,#9edcff0a 0 27%,transparent 68%)!important}
+.power-wheel .wheel-halo:before,.power-wheel .wheel-halo:after{content:none!important;display:none!important}
+.power-wheel .wheel-track{animation:none!important}
+.power-wheel .wheel-content{animation:none!important}
+.power-wheel .wheel-power:after{display:none!important;content:none!important}
+.power-wheel .portal-closed{opacity:.5!important;filter:grayscale(1)!important;cursor:not-allowed!important}
 
 /* Souffles fixes : retrait des rotations et flammes orbitales. */
 .power-wheel .wheel-track,.power-wheel .wheel-content,.power-wheel .wheel-halo:before,.power-wheel .wheel-halo:after{animation:none!important}
