@@ -3974,3 +3974,43 @@ body[data-view="power"] .power.selected .power-name{letter-spacing:.07em!importa
  #entry-screen .entry-content>p{padding:14px 15px!important;font-size:15px!important;line-height:1.75!important}
  #entry-screen .entry-warning p{font-size:12px!important}
 }
+
+
+/* Correctif définitif des traits blancs dans les fiches de souffle. */
+body[data-view="power"] .power.selected,
+body[data-view="power"] .power.selected *{
+  outline-color:var(--soft-edge)!important;
+}
+body[data-view="power"] .power.selected hr,
+body[data-view="power"] .power.selected .power-body:before,
+body[data-view="power"] .power.selected .power-body:after,
+body[data-view="power"] .power.selected .rubrique:before,
+body[data-view="power"] .power.selected .rubrique:after,
+body[data-view="power"] .power.selected .rubrique-label:before,
+body[data-view="power"] .power.selected .rubrique-label:after{
+  display:none!important;
+  content:none!important;
+  background:none!important;
+  box-shadow:none!important;
+}
+body[data-view="power"] .power.selected .rubrique,
+body[data-view="power"] .power.selected .power-body,
+body[data-view="power"] .power.selected .leadership,
+body[data-view="power"] .power.selected .leadership p,
+body[data-view="power"] .power.selected .bonus-list,
+body[data-view="power"] .power.selected .note{
+  border-top-color:var(--soft-edge)!important;
+  border-bottom-color:var(--soft-edge)!important;
+}
+body[data-view="power"] .power.selected .rubrique,
+body[data-view="power"] .power.selected .power-body{
+  background-image:none!important;
+}
+body[data-view="power"] .power.selected .power-illustration{
+  border-color:var(--soft-edge)!important;
+}
+body[data-view="power"] .power.selected .rubrique h3,
+body[data-view="power"] .power.selected .rubrique h4{
+  border-bottom-color:var(--soft-edge)!important;
+  box-shadow:none!important;
+}
