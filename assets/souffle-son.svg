@@ -1,1 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 190"><defs><radialGradient id="b"><stop stop-color="#6c36a5"/><stop offset=".5" stop-color="#25103e"/><stop offset="1" stop-color="#080510"/></radialGradient></defs><rect width="640" height="190" fill="url(#b)"/><g fill="none" stroke="#d8aaff" stroke-width="4"><circle cx="320" cy="95" r="18"/><circle cx="320" cy="95" r="42" opacity=".9"/><circle cx="320" cy="95" r="68" opacity=".75"/><circle cx="320" cy="95" r="96" opacity=".6"/><circle cx="320" cy="95" r="126" opacity=".4"/><path d="M25 95h130l30-30 30 60 30-60 30 60 30-30h260" stroke-width="5" stroke-linejoin="round"/></g><g fill="#f3d9ff"><circle cx="320" cy="95" r="6"/><circle cx="190" cy="34" r="3"/><circle cx="462" cy="45" r="4"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 190">
+<defs>
+ <radialGradient id="b"><stop stop-color="#8156b2"/><stop offset=".52" stop-color="#25143e"/><stop offset="1" stop-color="#080510"/></radialGradient>
+ <radialGradient id="r"><stop stop-color="#ead8ff" stop-opacity=".5"/><stop offset="1" stop-color="#c99cff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="640" height="190" fill="url(#b)"/>
+<ellipse cx="320" cy="95" rx="230" ry="85" fill="url(#r)"/>
+<g fill="none" stroke="#d8b8ff" stroke-width="3">
+ <ellipse cx="320" cy="95" rx="38" ry="23"/>
+ <ellipse cx="320" cy="95" rx="82" ry="49" opacity=".82"/>
+ <ellipse cx="320" cy="95" rx="132" ry="75" opacity=".64"/>
+ <ellipse cx="320" cy="95" rx="190" ry="94" opacity=".42"/>
+</g>
+<g fill="#f3e5ff">
+ <circle cx="320" cy="95" r="5"/><circle cx="165" cy="43" r="3"/><circle cx="475" cy="48" r="4"/>
+</g>
+</svg>
