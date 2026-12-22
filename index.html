@@ -4017,6 +4017,57 @@ body[data-view="power"] .power.selected summary{
   .power-wheel{filter:none}
 }
 
+
+
+/* Avis aux visiteurs — parchemin aux glycines */
+#entry-screen .entry-warning{
+  position:relative!important;isolation:isolate!important;overflow:hidden!important;
+  display:flex!important;align-items:center!important;gap:17px!important;
+  max-width:720px!important;margin:24px auto!important;padding:21px 25px!important;
+  border:1px solid rgba(202,164,231,.78)!important;
+  border-left:4px solid #b98bd8!important;border-radius:5px 16px 16px 5px!important;
+  background:
+    radial-gradient(ellipse at 8% 12%,rgba(190,151,219,.25),transparent 42%),
+    radial-gradient(ellipse at 92% 88%,rgba(151,117,185,.18),transparent 44%),
+    linear-gradient(115deg,rgba(244,235,222,.97),rgba(226,214,231,.96) 52%,rgba(239,228,237,.97))!important;
+  box-shadow:0 12px 30px rgba(0,0,0,.24),0 0 24px rgba(181,139,216,.18),
+    inset 0 0 0 4px rgba(255,255,255,.25),inset 0 0 24px rgba(137,101,164,.10)!important;
+  text-align:left!important;
+}
+#entry-screen .entry-warning:before{
+  content:""!important;position:absolute!important;inset:7px!important;z-index:-1!important;
+  border:1px solid rgba(135,99,157,.28)!important;border-radius:3px 11px 3px 11px!important;
+  pointer-events:none!important;
+  background:repeating-linear-gradient(0deg,transparent 0 27px,rgba(123,94,144,.045) 28px)!important;
+}
+#entry-screen .entry-warning:after{
+  content:"❧"!important;position:absolute!important;right:13px!important;bottom:-22px!important;
+  color:rgba(132,91,157,.16)!important;font:64px Georgia,serif!important;
+  transform:rotate(-18deg)!important;pointer-events:none!important;
+}
+#entry-screen .entry-warning .entry-warning-mark{
+  flex:0 0 46px!important;width:46px!important;height:46px!important;
+  display:grid!important;place-items:center!important;
+  border:1px solid rgba(139,99,166,.48)!important;border-radius:50%!important;
+  background:radial-gradient(circle,rgba(255,255,255,.82),rgba(197,164,216,.34))!important;
+  color:#80559c!important;font-size:26px!important;
+  text-shadow:0 0 13px rgba(145,103,175,.35)!important;
+  box-shadow:0 0 0 5px rgba(150,112,178,.09),0 0 20px rgba(150,112,178,.18)!important;
+}
+#entry-screen .entry-warning strong{
+  display:block!important;margin:0 0 7px!important;
+  color:#76508e!important;font:700 12px Cinzel,serif!important;
+  letter-spacing:.19em!important;text-shadow:0 1px rgba(255,255,255,.7)!important;
+}
+#entry-screen .entry-warning p{
+  margin:0!important;color:#493b50!important;
+  font:500 13px/1.85 Inter,sans-serif!important;
+}
+@media(max-width:600px){
+  #entry-screen .entry-warning{padding:17px!important;gap:12px!important}
+  #entry-screen .entry-warning .entry-warning-mark{flex-basis:38px!important;width:38px!important;height:38px!important}
+}
+
 </style>
 </head>
 <body class="codex-locked">
