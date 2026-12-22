@@ -3399,6 +3399,15 @@ body[data-view="power"][data-power="flamme"]{--soft-base:#2b1d1b;--soft-a:#d68a6
 body[data-view="power"][data-power="brume"]{--soft-base:#1b2731;--soft-a:#a8c6d955;--soft-b:#d7e5ef30;--soft-panel:#22313d;--soft-card:#30424f;--soft-edge:#b9d0df77;--soft-title:#e3f2ff;--soft-glow:#9dbfd044}
 body[data-view="power"][data-power="amour"]{--soft-base:#2b1b2a;--soft-a:#d88ab455;--soft-b:#f0c3d930;--soft-panel:#342238;--soft-card:#49304a;--soft-edge:#e3a8ca77;--soft-title:#ffe0ef;--soft-glow:#d88ab444}
 
+
+/* Couleur du souffle sur tout l'arrière-plan de chaque fiche. */
+body[data-view="power"]{background:var(--soft-base)!important;background-image:radial-gradient(ellipse at 50% 0%,var(--soft-a),transparent 58%),linear-gradient(180deg,var(--soft-base),#090e18 100%)!important;background-attachment:fixed!important}
+body[data-view="power"] #souffles{background:transparent!important}
+body[data-view="power"] .power.selected{background:linear-gradient(145deg,var(--soft-panel),var(--soft-base) 82%)!important;border-color:var(--soft-edge)!important;box-shadow:0 20px 70px #0006,inset 0 0 65px var(--soft-glow)!important}
+body[data-view="power"] .power.selected .rubrique{background:linear-gradient(145deg,var(--soft-card),var(--soft-panel))!important;border-color:var(--soft-edge)!important}
+body[data-view="power"][data-power="foudre"]{--soft-base:#17162b;--soft-a:#8e7ae866;--soft-b:#c7b9ee30;--soft-panel:#24213d;--soft-card:#302c4b;--soft-edge:#b8a8e477;--soft-title:#e3d9ff;--soft-glow:#9c8bd744}
+body[data-view="power"][data-power="foudre"] .power.selected .power-illustration.foudre>svg{display:none!important}
+
 </style>
 </head>
 <body class="codex-locked">
