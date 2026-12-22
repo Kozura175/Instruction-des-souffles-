@@ -3380,6 +3380,25 @@ body[data-view="power"][data-power="amour"] .power.selected .rubrique{background
 .power-wheel .wheel-art.brume:before,.power-wheel .wheel-art.foudre:before,.power-wheel .wheel-art.amour:before{display:none!important}
 .power-wheel .wheel-art.brume:after,.power-wheel .wheel-art.foudre:after,.power-wheel .wheel-art.amour:after{content:""!important;display:block!important;position:absolute!important;inset:0!important;border-radius:50%!important;pointer-events:none!important;background:linear-gradient(180deg,#07101a08 15%,#07101a22 55%,#07101a99 100%)!important;border:2px solid #ffffff66!important;box-shadow:inset 0 0 0 5px #07101a44,inset 0 0 24px #0008!important}
 
+
+/* Fonds doux et naturels des fiches Pourfendeurs. */
+body[data-view="power"]{background-color:#101725!important;background-image:radial-gradient(ellipse at 18% 12%,var(--soft-a),transparent 42%),radial-gradient(ellipse at 82% 78%,var(--soft-b),transparent 48%),linear-gradient(145deg,var(--soft-base),#0b111c 88%)!important;background-attachment:fixed!important}
+body[data-view="power"] .codex-vfx,body[data-view="power"] .living-particles,body[data-view="power"] .living-particle,body[data-view="power"] .power.selected:after,body[data-view="power"] .power.selected:before{display:none!important;content:none!important;animation:none!important}
+body[data-view="power"] .power.selected{background:linear-gradient(145deg,var(--soft-panel),#101724 92%)!important;border:1px solid var(--soft-edge)!important;box-shadow:0 18px 55px #0005,inset 0 1px #ffffff18!important}
+body[data-view="power"] .power.selected summary{background:linear-gradient(90deg,var(--soft-glow),#ffffff04 78%)!important;border-bottom:1px solid var(--soft-edge)!important}
+body[data-view="power"] .power.selected .rubrique{background:linear-gradient(145deg,var(--soft-card),#101722ee)!important;border:1px solid var(--soft-edge)!important;box-shadow:0 8px 24px #0003,inset 0 1px #ffffff12!important}
+body[data-view="power"] .power.selected .rubrique:before{display:none!important}
+body[data-view="power"] .power.selected .bonus{background:var(--soft-glow)!important;border-color:var(--soft-edge)!important;color:var(--soft-title)!important}
+body[data-view="power"] .power-name,body[data-view="power"] .rubrique-label,body[data-view="power"] .aura-heading{color:var(--soft-title)!important}
+body[data-view="power"][data-power="fleur"]{--soft-base:#241522;--soft-a:#d76b9c55;--soft-b:#f1b6cf30;--soft-panel:#291a2b;--soft-card:#382239;--soft-edge:#e9a9c866;--soft-title:#ffd3e5;--soft-glow:#c96c9940}
+body[data-view="power"][data-power="roche"]{--soft-base:#1a2228;--soft-a:#a9b5b955;--soft-b:#d2c2a030;--soft-panel:#202a30;--soft-card:#303b40;--soft-edge:#c2c8c477;--soft-title:#e6e5dc;--soft-glow:#aab8bf35}
+body[data-view="power"][data-power="foudre"]{--soft-base:#1b1b2b;--soft-a:#9b8bd755;--soft-b:#c7b9ee30;--soft-panel:#242238;--soft-card:#302d49;--soft-edge:#b8a8e477;--soft-title:#e3d9ff;--soft-glow:#9c8bd744}
+body[data-view="power"][data-power="eau"]{--soft-base:#142630;--soft-a:#73b9d955;--soft-b:#b1dce530;--soft-panel:#192e3a;--soft-card:#23404d;--soft-edge:#8bc9df77;--soft-title:#d4f3ff;--soft-glow:#70b9d944}
+body[data-view="power"][data-power="son"]{--soft-base:#241c2c;--soft-a:#b99acb55;--soft-b:#e2c6e530;--soft-panel:#2b2235;--soft-card:#3a2c45;--soft-edge:#c6a9d877;--soft-title:#f0dcfa;--soft-glow:#b58bc744}
+body[data-view="power"][data-power="flamme"]{--soft-base:#2b1d1b;--soft-a:#d68a6555;--soft-b:#eac09a30;--soft-panel:#342321;--soft-card:#49302a;--soft-edge:#dba18177;--soft-title:#ffe0c9;--soft-glow:#d88b6544}
+body[data-view="power"][data-power="brume"]{--soft-base:#1b2731;--soft-a:#a8c6d955;--soft-b:#d7e5ef30;--soft-panel:#22313d;--soft-card:#30424f;--soft-edge:#b9d0df77;--soft-title:#e3f2ff;--soft-glow:#9dbfd044}
+body[data-view="power"][data-power="amour"]{--soft-base:#2b1b2a;--soft-a:#d88ab455;--soft-b:#f0c3d930;--soft-panel:#342238;--soft-card:#49304a;--soft-edge:#e3a8ca77;--soft-title:#ffe0ef;--soft-glow:#d88ab444}
+
 </style>
 </head>
 <body class="codex-locked">
